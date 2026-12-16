@@ -1,11 +1,11 @@
 {
   "schema": "bubble-labs-token-headline/v1",
-  "updated_at": "2026-12-15T04:01:01.485432+00:00",
+  "updated_at": "2026-12-16T04:01:11.151793+00:00",
   "headline": {
-    "all_time_total": 42241279181,
-    "all_time_input_output": 183855051,
-    "this_year_total": 42241279181,
-    "this_month_total": 38006735111,
-    "this_month_input_output": 163413793
+    "all_time_total": 44466001508,
+    "all_time_input_output": 186702550,
+    "this_year_total": 44466001508,
+    "this_month_total": 43205746574,
+    "this_month_input_output": 181504516
   }
 }
